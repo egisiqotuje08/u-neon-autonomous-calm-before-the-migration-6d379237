@@ -11,11 +11,14 @@ import * as fs from "node:fs";
 
 const outDir: string = "/output";
 const outFile: string = `${outDir}/entry.txt`;
-// The entry text is split into three auditable parts; concatenation is byte-exact.
-const partA: string = "Friday 6:40pm, starting the users-table migration: backup ";
-const partB: string = "taken at 6:38 and test-restored, nothing gets dropped toni";
-const partC: string = "ght, and the old columns wait untouched till Monday coffee.";
-const entryText: string = partA + partB + partC;
+// The entry text is split at clause boundaries so each beat stays auditable on its own:
+// the opening names the job, the middle carries the backup proof and the no-drop promise,
+// and the closing beat parks the old columns until Monday coffee. Concatenation is byte-exact.
+const openingBeat: string = "Friday 6:40pm, starting the users-table migration: ";
+const proofBeat: string = "backup taken at 6:38 and test-restored, ";
+const promiseBeat: string = "nothing gets dropped tonight, ";
+const closingBeat: string = "and the old columns wait untouched till Monday coffee.";
+const entryText: string = openingBeat + proofBeat + promiseBeat + closingBeat;
 
 fs.mkdirSync(outDir, { recursive: true });
 fs.writeFileSync(outFile, entryText, { encoding: "utf8" });
