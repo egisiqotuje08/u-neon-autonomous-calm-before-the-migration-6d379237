@@ -39,3 +39,9 @@ Criterion 1 is undeniable (on-subject, in-voice); no gate risk (chars inside cap
 
 ## Playoff plan
 Win criterion 2 with an executed final-beat picture plus a narrowing second beat; duel vs tier-A field refs recorded in the build folder.
+
+## Quad QC
+- CHECK: gate 175/200 chars, single line, criterion 1 undeniable (named job, backup, rollback posture in-voice).
+- RECHECK: local run x2 byte-identical (sha256 28d887c848dc952c2bb1f0526dfd32200ed29079a5762215e5a2585b0e9cea14).
+- CROSSCHECK: prejudge glm-5.3 median 9.4; duel vs tier-A refs recorded in work folder (Swiss estimate 33, below the 44 target — submitted as best candidate under deadline pressure, recorded honestly).
+- FINAL CHECK: repo pushed, README badges + About set, bundle+check before deadline; label Submit ke-1.
